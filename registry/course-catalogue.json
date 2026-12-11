@@ -1,0 +1,1150 @@
+{
+  "schema": "portfolio-strategy-public-course-catalogue/v1",
+  "prepared_date": "2026-12-11",
+  "source_repository": "pzg8794/DataScience",
+  "source_commit": "94fa60bc767c8160375f798d88cd7687976dbb5c",
+  "source_navigation_url": "https://github.com/pzg8794/DataScience/blob/94fa60bc767c8160375f798d88cd7687976dbb5c/CATALOGUE/NAVIGATION.json",
+  "scope": "All 50 retained UofR/RIT course/source identities in the pinned master catalogue; historical and unresolved leads included.",
+  "counts": {
+    "UofR": 34,
+    "RIT": 16,
+    "total": 50
+  },
+  "authority": "Derived public navigation view; DataScience remains root navigation authority, the existing private registry retains provenance/history, and original owning masters retain source authority.",
+  "summary_authorship": "Source-focus summaries are concise strategy-layer descriptions derived from the existing catalogue pages, not new personal learning testimony or official course titles.",
+  "limits": [
+    "Not a transcript, enrollment roster, completion ledger or credential decision.",
+    "Source-folder labels are preserved without assigning invented calendar dates.",
+    "Course pages were read and hash-verified; their linked primary artifacts were not freshly retrieved.",
+    "Historical branch candidates are included for navigation only; current portfolio mapping requires exact evidence and the applicable rubric.",
+    "Restricted source bodies, learner records, grades, raw correspondence and private filesystem paths are excluded."
+  ],
+  "records": [
+    {
+      "id": "UOFR:ED447",
+      "institution": "UofR",
+      "course_code": "ED447",
+      "source_contexts": [
+        "Semester3/Semester1(UofR)/Semester1A(UofR)"
+      ],
+      "calendar_term": "not inferred from source-folder context",
+      "source_focus": "Disability, equity and EQUITAS research-paper/presentation references.",
+      "evidence_limit": "Metadata association only; source meaning and whole-course mastery are not established by this entry.",
+      "meaning_basis": [
+        "METADATA_ASSOCIATION_ONLY"
+      ],
+      "legacy_candidate_primary_branch": "B1",
+      "legacy_candidate_secondary_branches": [
+        "B6"
+      ],
+      "legacy_candidate_portfolio_role": "direct",
+      "branch_mapping_status": "Historical candidate routing; not current rubric acceptance or an exclusion rule",
+      "catalogue_url": "https://github.com/pzg8794/DataScience/blob/94fa60bc767c8160375f798d88cd7687976dbb5c/CATALOGUE/entities/UOFR-ED447/README.md",
+      "enrollment_completion_status": "Not established by this catalogue"
+    },
+    {
+      "id": "UOFR:ED405",
+      "institution": "UofR",
+      "course_code": "ED405",
+      "source_contexts": [
+        "Semester3/Semester1(UofR)/Semester1A(UofR)"
+      ],
+      "calendar_term": "not inferred from source-folder context",
+      "source_focus": "Assessment and student-profile source references.",
+      "evidence_limit": "Metadata association only; no new reading of the underlying student-profile source or learner records.",
+      "meaning_basis": [
+        "METADATA_ASSOCIATION_ONLY"
+      ],
+      "legacy_candidate_primary_branch": "B3",
+      "legacy_candidate_secondary_branches": [
+        "B1",
+        "B2"
+      ],
+      "legacy_candidate_portfolio_role": "direct",
+      "branch_mapping_status": "Historical candidate routing; not current rubric acceptance or an exclusion rule",
+      "catalogue_url": "https://github.com/pzg8794/DataScience/blob/94fa60bc767c8160375f798d88cd7687976dbb5c/CATALOGUE/entities/UOFR-ED405/README.md",
+      "enrollment_completion_status": "Not established by this catalogue"
+    },
+    {
+      "id": "UOFR:ED451",
+      "institution": "UofR",
+      "course_code": "ED451",
+      "source_contexts": [
+        "Semester3/Semester1(UofR)/Semester1B(UofR)"
+      ],
+      "calendar_term": "not inferred from source-folder context",
+      "source_focus": "Inclusive teaching philosophy and learning-assistant lesson references.",
+      "evidence_limit": "Metadata association only; teaching enactment and outcomes require the particular source record.",
+      "meaning_basis": [
+        "METADATA_ASSOCIATION_ONLY"
+      ],
+      "legacy_candidate_primary_branch": "B3",
+      "legacy_candidate_secondary_branches": [
+        "B1",
+        "B6"
+      ],
+      "legacy_candidate_portfolio_role": "direct",
+      "branch_mapping_status": "Historical candidate routing; not current rubric acceptance or an exclusion rule",
+      "catalogue_url": "https://github.com/pzg8794/DataScience/blob/94fa60bc767c8160375f798d88cd7687976dbb5c/CATALOGUE/entities/UOFR-ED451/README.md",
+      "enrollment_completion_status": "Not established by this catalogue"
+    },
+    {
+      "id": "UOFR:EDE476",
+      "institution": "UofR",
+      "course_code": "EDE476",
+      "source_contexts": [
+        "Semester3/Semester1(UofR)/Semester1B(UofR)"
+      ],
+      "calendar_term": "not inferred from source-folder context",
+      "source_focus": "Cultural ethnography and EQUITAS research-paper references.",
+      "evidence_limit": "Metadata association only; cultural inquiry and related designs retain their own source roles.",
+      "meaning_basis": [
+        "METADATA_ASSOCIATION_ONLY"
+      ],
+      "legacy_candidate_primary_branch": "B2",
+      "legacy_candidate_secondary_branches": [
+        "B3",
+        "B4"
+      ],
+      "legacy_candidate_portfolio_role": "direct",
+      "branch_mapping_status": "Historical candidate routing; not current rubric acceptance or an exclusion rule",
+      "catalogue_url": "https://github.com/pzg8794/DataScience/blob/94fa60bc767c8160375f798d88cd7687976dbb5c/CATALOGUE/entities/UOFR-EDE476/README.md",
+      "enrollment_completion_status": "Not established by this catalogue"
+    },
+    {
+      "id": "UOFR:EDE498A",
+      "institution": "UofR",
+      "course_code": "EDE498A",
+      "source_contexts": [
+        "Semester3/Semester1(UofR)/Semester1B(UofR)"
+      ],
+      "calendar_term": "not inferred from source-folder context",
+      "source_focus": "Educational technology recommendations and Puzzle Plan reflective-journal references.",
+      "evidence_limit": "Metadata association only; recommendation, authored design, implementation and use remain separate.",
+      "meaning_basis": [
+        "METADATA_ASSOCIATION_ONLY"
+      ],
+      "legacy_candidate_primary_branch": "B4",
+      "legacy_candidate_secondary_branches": [
+        "B3"
+      ],
+      "legacy_candidate_portfolio_role": "direct",
+      "branch_mapping_status": "Historical candidate routing; not current rubric acceptance or an exclusion rule",
+      "catalogue_url": "https://github.com/pzg8794/DataScience/blob/94fa60bc767c8160375f798d88cd7687976dbb5c/CATALOGUE/entities/UOFR-EDE498A/README.md",
+      "enrollment_completion_status": "Not established by this catalogue"
+    },
+    {
+      "id": "UOFR:ED400",
+      "institution": "UofR",
+      "course_code": "ED400",
+      "source_contexts": [
+        "Semester4/Semester2(UofR)"
+      ],
+      "calendar_term": "not inferred from source-folder context",
+      "source_focus": "Teacher agency, reflective writing and teaching-portfolio references.",
+      "evidence_limit": "Metadata association only; preserved portfolio versions retain their own approval and production states.",
+      "meaning_basis": [
+        "METADATA_ASSOCIATION_ONLY"
+      ],
+      "legacy_candidate_primary_branch": "B6",
+      "legacy_candidate_secondary_branches": [
+        "B1",
+        "B2"
+      ],
+      "legacy_candidate_portfolio_role": "direct",
+      "branch_mapping_status": "Historical candidate routing; not current rubric acceptance or an exclusion rule",
+      "catalogue_url": "https://github.com/pzg8794/DataScience/blob/94fa60bc767c8160375f798d88cd7687976dbb5c/CATALOGUE/entities/UOFR-ED400/README.md",
+      "enrollment_completion_status": "Not established by this catalogue"
+    },
+    {
+      "id": "UOFR:ED415",
+      "institution": "UofR",
+      "course_code": "ED415",
+      "source_contexts": [
+        "Semester4/Semester2(UofR)"
+      ],
+      "calendar_term": "not inferred from source-folder context",
+      "source_focus": "Class presentation and reflective inquiry references.",
+      "evidence_limit": "Metadata association only; no whole-course learning or completion inference.",
+      "meaning_basis": [
+        "METADATA_ASSOCIATION_ONLY"
+      ],
+      "legacy_candidate_primary_branch": "B1",
+      "legacy_candidate_secondary_branches": [
+        "B2",
+        "B6",
+        "B3"
+      ],
+      "legacy_candidate_portfolio_role": "direct",
+      "branch_mapping_status": "Historical candidate routing; not current rubric acceptance or an exclusion rule",
+      "catalogue_url": "https://github.com/pzg8794/DataScience/blob/94fa60bc767c8160375f798d88cd7687976dbb5c/CATALOGUE/entities/UOFR-ED415/README.md",
+      "enrollment_completion_status": "Not established by this catalogue"
+    },
+    {
+      "id": "UOFR:ED452A",
+      "institution": "UofR",
+      "course_code": "ED452A",
+      "source_contexts": [
+        "Semester4/Semester2(UofR)"
+      ],
+      "calendar_term": "not inferred from source-folder context",
+      "source_focus": "Unplugged binary and transposed lesson-plan references.",
+      "evidence_limit": "Metadata association only; plans, enactment, assessment and learner effects remain distinct.",
+      "meaning_basis": [
+        "METADATA_ASSOCIATION_ONLY"
+      ],
+      "legacy_candidate_primary_branch": "B3",
+      "legacy_candidate_secondary_branches": [
+        "B1",
+        "B2",
+        "B6"
+      ],
+      "legacy_candidate_portfolio_role": "direct",
+      "branch_mapping_status": "Historical candidate routing; not current rubric acceptance or an exclusion rule",
+      "catalogue_url": "https://github.com/pzg8794/DataScience/blob/94fa60bc767c8160375f798d88cd7687976dbb5c/CATALOGUE/entities/UOFR-ED452A/README.md",
+      "enrollment_completion_status": "Not established by this catalogue"
+    },
+    {
+      "id": "UOFR:EDE484A",
+      "institution": "UofR",
+      "course_code": "EDE484A",
+      "source_contexts": [
+        "Semester4/Semester2(UofR)"
+      ],
+      "calendar_term": "not inferred from source-folder context",
+      "source_focus": "Digital-learning group-presentation and baseline-journal references.",
+      "evidence_limit": "Metadata association only; the surviving designs are not automatically the exact assessed unit.",
+      "meaning_basis": [
+        "METADATA_ASSOCIATION_ONLY"
+      ],
+      "legacy_candidate_primary_branch": "B4",
+      "legacy_candidate_secondary_branches": [
+        "B2",
+        "B3",
+        "B6"
+      ],
+      "legacy_candidate_portfolio_role": "direct",
+      "branch_mapping_status": "Historical candidate routing; not current rubric acceptance or an exclusion rule",
+      "catalogue_url": "https://github.com/pzg8794/DataScience/blob/94fa60bc767c8160375f798d88cd7687976dbb5c/CATALOGUE/entities/UOFR-EDE484A/README.md",
+      "enrollment_completion_status": "Not established by this catalogue"
+    },
+    {
+      "id": "UOFR:EDE498B",
+      "institution": "UofR",
+      "course_code": "EDE498B",
+      "source_contexts": [
+        "Semester4/Semester2(UofR)"
+      ],
+      "calendar_term": "not inferred from source-folder context",
+      "source_focus": "Reflective-journal source reference.",
+      "evidence_limit": "Metadata association only; reflection is not evidence of delivered instruction or measured outcomes.",
+      "meaning_basis": [
+        "METADATA_ASSOCIATION_ONLY"
+      ],
+      "legacy_candidate_primary_branch": "B4",
+      "legacy_candidate_secondary_branches": [
+        "B3"
+      ],
+      "legacy_candidate_portfolio_role": "direct",
+      "branch_mapping_status": "Historical candidate routing; not current rubric acceptance or an exclusion rule",
+      "catalogue_url": "https://github.com/pzg8794/DataScience/blob/94fa60bc767c8160375f798d88cd7687976dbb5c/CATALOGUE/entities/UOFR-EDE498B/README.md",
+      "enrollment_completion_status": "Not established by this catalogue"
+    },
+    {
+      "id": "UOFR:EDU437",
+      "institution": "UofR",
+      "course_code": "EDU437",
+      "source_contexts": [
+        "Semester4/Semester2(UofR)"
+      ],
+      "calendar_term": "not inferred from source-folder context",
+      "source_focus": "Coding-as-literacy proposal and alignment-brief references.",
+      "evidence_limit": "Metadata association only; proposal and alignment documents do not establish implementation.",
+      "meaning_basis": [
+        "METADATA_ASSOCIATION_ONLY"
+      ],
+      "legacy_candidate_primary_branch": "B4",
+      "legacy_candidate_secondary_branches": [
+        "B2",
+        "B3"
+      ],
+      "legacy_candidate_portfolio_role": "direct",
+      "branch_mapping_status": "Historical candidate routing; not current rubric acceptance or an exclusion rule",
+      "catalogue_url": "https://github.com/pzg8794/DataScience/blob/94fa60bc767c8160375f798d88cd7687976dbb5c/CATALOGUE/entities/UOFR-EDU437/README.md",
+      "enrollment_completion_status": "Not established by this catalogue"
+    },
+    {
+      "id": "UOFR:EDF410E",
+      "institution": "UofR",
+      "course_code": "EDF410E",
+      "source_contexts": [
+        "Semester4/Semester2(UofR)"
+      ],
+      "calendar_term": "not inferred from source-folder context",
+      "source_focus": "Retained course-code and classification lead.",
+      "evidence_limit": "No source-grounded artifact meaning is established in this catalogue entry.",
+      "meaning_basis": [
+        "METADATA_ASSOCIATION_ONLY"
+      ],
+      "legacy_candidate_primary_branch": "B5",
+      "legacy_candidate_secondary_branches": [
+        "B6"
+      ],
+      "legacy_candidate_portfolio_role": "direct",
+      "branch_mapping_status": "Historical candidate routing; not current rubric acceptance or an exclusion rule",
+      "catalogue_url": "https://github.com/pzg8794/DataScience/blob/94fa60bc767c8160375f798d88cd7687976dbb5c/CATALOGUE/entities/UOFR-EDF410E/README.md",
+      "enrollment_completion_status": "Not established by this catalogue"
+    },
+    {
+      "id": "UOFR:ED452C",
+      "institution": "UofR",
+      "course_code": "ED452C",
+      "source_contexts": [
+        "Semester4(UofR)"
+      ],
+      "calendar_term": "not inferred from source-folder context",
+      "source_focus": "Inclusive practice, person-environment fit, access, agency and self-determination.",
+      "evidence_limit": "Based on existing source explanations; linked underlying bodies may remain unread.",
+      "meaning_basis": [
+        "EXISTING_SOURCE_SUPPORTED_MEANING"
+      ],
+      "legacy_candidate_primary_branch": "B3",
+      "legacy_candidate_secondary_branches": [
+        "B1",
+        "B6"
+      ],
+      "legacy_candidate_portfolio_role": "direct",
+      "branch_mapping_status": "Historical candidate routing; not current rubric acceptance or an exclusion rule",
+      "catalogue_url": "https://github.com/pzg8794/DataScience/blob/94fa60bc767c8160375f798d88cd7687976dbb5c/CATALOGUE/entities/UOFR-ED452C/README.md",
+      "enrollment_completion_status": "Not established by this catalogue"
+    },
+    {
+      "id": "UOFR:EDE448",
+      "institution": "UofR",
+      "course_code": "EDE448",
+      "source_contexts": [
+        "Semester4(UofR)"
+      ],
+      "calendar_term": "not inferred from source-folder context",
+      "source_focus": "Autism, sensory access, anti-deficit interpretation and classroom inclusion.",
+      "evidence_limit": "Source-supported design and reflection; particular activities and contribution roles remain distinct.",
+      "meaning_basis": [
+        "EXISTING_SOURCE_SUPPORTED_MEANING"
+      ],
+      "legacy_candidate_primary_branch": "B3",
+      "legacy_candidate_secondary_branches": [
+        "B1",
+        "B5"
+      ],
+      "legacy_candidate_portfolio_role": "direct",
+      "branch_mapping_status": "Historical candidate routing; not current rubric acceptance or an exclusion rule",
+      "catalogue_url": "https://github.com/pzg8794/DataScience/blob/94fa60bc767c8160375f798d88cd7687976dbb5c/CATALOGUE/entities/UOFR-EDE448/README.md",
+      "enrollment_completion_status": "Not established by this catalogue"
+    },
+    {
+      "id": "UOFR:EDU498",
+      "institution": "UofR",
+      "course_code": "EDU498",
+      "source_contexts": [
+        "Semester4(UofR)"
+      ],
+      "calendar_term": "not inferred from source-folder context",
+      "source_focus": "Literacy, identity, criticality, multimodality and culturally situated participation.",
+      "evidence_limit": "Based on existing source explanations; no new claim of implementation or learning gains.",
+      "meaning_basis": [
+        "EXISTING_SOURCE_SUPPORTED_MEANING"
+      ],
+      "legacy_candidate_primary_branch": "B2",
+      "legacy_candidate_secondary_branches": [
+        "B3",
+        "B4",
+        "B6"
+      ],
+      "legacy_candidate_portfolio_role": "direct",
+      "branch_mapping_status": "Historical candidate routing; not current rubric acceptance or an exclusion rule",
+      "catalogue_url": "https://github.com/pzg8794/DataScience/blob/94fa60bc767c8160375f798d88cd7687976dbb5c/CATALOGUE/entities/UOFR-EDU498/README.md",
+      "enrollment_completion_status": "Not established by this catalogue"
+    },
+    {
+      "id": "UOFR:EDU486",
+      "institution": "UofR",
+      "course_code": "EDU486",
+      "source_contexts": [
+        "Semester4(UofR)"
+      ],
+      "calendar_term": "not inferred from source-folder context",
+      "source_focus": "Research-to-design connections for access-centered STEM and community knowledge.",
+      "evidence_limit": "Camp preparation, shared planning, facilitation and material editions retain separate attribution.",
+      "meaning_basis": [
+        "EXISTING_SOURCE_SUPPORTED_MEANING"
+      ],
+      "legacy_candidate_primary_branch": "B5",
+      "legacy_candidate_secondary_branches": [
+        "B3",
+        "B4",
+        "B6"
+      ],
+      "legacy_candidate_portfolio_role": "direct_candidate",
+      "branch_mapping_status": "Historical candidate routing; not current rubric acceptance or an exclusion rule",
+      "catalogue_url": "https://github.com/pzg8794/DataScience/blob/94fa60bc767c8160375f798d88cd7687976dbb5c/CATALOGUE/entities/UOFR-EDU486/README.md",
+      "enrollment_completion_status": "Not established by this catalogue"
+    },
+    {
+      "id": "UOFR:EDU442",
+      "institution": "UofR",
+      "course_code": "EDU442",
+      "source_contexts": [
+        "Semester5/Semester3(UofR)"
+      ],
+      "calendar_term": "not inferred from source-folder context",
+      "source_focus": "Identity, power, anti-bias inquiry and relationships among race, disability, class and language.",
+      "evidence_limit": "Source-supported interpretation; document type and actual instructional use remain separate.",
+      "meaning_basis": [
+        "EXISTING_SOURCE_SUPPORTED_MEANING"
+      ],
+      "legacy_candidate_primary_branch": "B1",
+      "legacy_candidate_secondary_branches": [
+        "B6",
+        "B4",
+        "B5"
+      ],
+      "legacy_candidate_portfolio_role": "direct",
+      "branch_mapping_status": "Historical candidate routing; not current rubric acceptance or an exclusion rule",
+      "catalogue_url": "https://github.com/pzg8794/DataScience/blob/94fa60bc767c8160375f798d88cd7687976dbb5c/CATALOGUE/entities/UOFR-EDU442/README.md",
+      "enrollment_completion_status": "Not established by this catalogue"
+    },
+    {
+      "id": "UOFR:ED452B",
+      "institution": "UofR",
+      "course_code": "ED452B",
+      "source_contexts": [
+        "Semester5/Semester3(UofR)"
+      ],
+      "calendar_term": "not inferred from source-folder context",
+      "source_focus": "Inclusive Minecraft unit, multiple assessment sources, debugging and explanation.",
+      "evidence_limit": "The unit is design evidence; source-specific enactment and outcomes must be established separately.",
+      "meaning_basis": [
+        "EXISTING_SOURCE_SUPPORTED_MEANING"
+      ],
+      "legacy_candidate_primary_branch": "B3",
+      "legacy_candidate_secondary_branches": [
+        "B4",
+        "B6"
+      ],
+      "legacy_candidate_portfolio_role": "direct",
+      "branch_mapping_status": "Historical candidate routing; not current rubric acceptance or an exclusion rule",
+      "catalogue_url": "https://github.com/pzg8794/DataScience/blob/94fa60bc767c8160375f798d88cd7687976dbb5c/CATALOGUE/entities/UOFR-ED452B/README.md",
+      "enrollment_completion_status": "Not established by this catalogue"
+    },
+    {
+      "id": "UOFR:EDE498C",
+      "institution": "UofR",
+      "course_code": "EDE498C",
+      "source_contexts": [
+        "Semester5/Semester3(UofR)"
+      ],
+      "calendar_term": "not inferred from source-folder context",
+      "source_focus": "Minecraft innovative-unit adaptation and analysis of the ED452B design foundation.",
+      "evidence_limit": "Source-declared reuse preserves distinct course roles and editions; it is not additional independent evidence.",
+      "meaning_basis": [
+        "EXISTING_SOURCE_SUPPORTED_MEANING"
+      ],
+      "legacy_candidate_primary_branch": "B4",
+      "legacy_candidate_secondary_branches": [
+        "B3",
+        "B5",
+        "B6"
+      ],
+      "legacy_candidate_portfolio_role": "direct",
+      "branch_mapping_status": "Historical candidate routing; not current rubric acceptance or an exclusion rule",
+      "catalogue_url": "https://github.com/pzg8794/DataScience/blob/94fa60bc767c8160375f798d88cd7687976dbb5c/CATALOGUE/entities/UOFR-EDE498C/README.md",
+      "enrollment_completion_status": "Not established by this catalogue"
+    },
+    {
+      "id": "UOFR:ED400A",
+      "institution": "UofR",
+      "course_code": "ED400A",
+      "source_contexts": [
+        "Semester5/Semester3(UofR)"
+      ],
+      "calendar_term": "not inferred from source-folder context",
+      "source_focus": "Reflective teacher-identity letter, condensation and post-discussion annotations.",
+      "evidence_limit": "Original writing, shorter revision and annotations remain visibly distinct versions.",
+      "meaning_basis": [
+        "EXISTING_SOURCE_SUPPORTED_MEANING"
+      ],
+      "legacy_candidate_primary_branch": "B6",
+      "legacy_candidate_secondary_branches": [
+        "B1",
+        "B5"
+      ],
+      "legacy_candidate_portfolio_role": "direct",
+      "branch_mapping_status": "Historical candidate routing; not current rubric acceptance or an exclusion rule",
+      "catalogue_url": "https://github.com/pzg8794/DataScience/blob/94fa60bc767c8160375f798d88cd7687976dbb5c/CATALOGUE/entities/UOFR-ED400A/README.md",
+      "enrollment_completion_status": "Not established by this catalogue"
+    },
+    {
+      "id": "UOFR:EDF419A",
+      "institution": "UofR",
+      "course_code": "EDF419A",
+      "source_contexts": [
+        "Semester5/Semester3(UofR)"
+      ],
+      "calendar_term": "not inferred from source-folder context",
+      "source_focus": "Clinical/seminar requirements, artifact-map rationale and field-experience resources.",
+      "evidence_limit": "Requirements and resource guidance are not proof of completed clinical activities.",
+      "meaning_basis": [
+        "EXISTING_SOURCE_SUPPORTED_MEANING"
+      ],
+      "legacy_candidate_primary_branch": "B5",
+      "legacy_candidate_secondary_branches": [
+        "B1",
+        "B3",
+        "B6"
+      ],
+      "legacy_candidate_portfolio_role": "direct",
+      "branch_mapping_status": "Historical candidate routing; not current rubric acceptance or an exclusion rule",
+      "catalogue_url": "https://github.com/pzg8794/DataScience/blob/94fa60bc767c8160375f798d88cd7687976dbb5c/CATALOGUE/entities/UOFR-EDF419A/README.md",
+      "enrollment_completion_status": "Not established by this catalogue"
+    },
+    {
+      "id": "UOFR:EDF447",
+      "institution": "UofR",
+      "course_code": "EDF447",
+      "source_contexts": [
+        "Semester5/Semester3(UofR)"
+      ],
+      "calendar_term": "not inferred from source-folder context",
+      "source_focus": "Snapshot of Practice and inclusive-practice discussion resources.",
+      "evidence_limit": "Overview, presentation and reflection sources retain their different roles; no evaluator result is inferred.",
+      "meaning_basis": [
+        "EXISTING_SOURCE_SUPPORTED_MEANING"
+      ],
+      "legacy_candidate_primary_branch": "B5",
+      "legacy_candidate_secondary_branches": [
+        "B1",
+        "B6"
+      ],
+      "legacy_candidate_portfolio_role": "direct",
+      "branch_mapping_status": "Historical candidate routing; not current rubric acceptance or an exclusion rule",
+      "catalogue_url": "https://github.com/pzg8794/DataScience/blob/94fa60bc767c8160375f798d88cd7687976dbb5c/CATALOGUE/entities/UOFR-EDF447/README.md",
+      "enrollment_completion_status": "Not established by this catalogue"
+    },
+    {
+      "id": "UOFR:EDF436",
+      "institution": "UofR",
+      "course_code": "EDF436",
+      "source_contexts": [
+        "Semester5/Semester3(UofR)",
+        "Semester6/UofR"
+      ],
+      "calendar_term": "not inferred from source-folder context",
+      "source_focus": "Clinical navigation across two distinct placements and earlier/later source contexts.",
+      "evidence_limit": "Placement-owned plans and evidence remain canonical; shared navigation does not merge the two placements.",
+      "meaning_basis": [
+        "EXISTING_SOURCE_SUPPORTED_MEANING"
+      ],
+      "legacy_candidate_primary_branch": "B5",
+      "legacy_candidate_secondary_branches": [
+        "B3",
+        "B4",
+        "B6"
+      ],
+      "legacy_candidate_portfolio_role": "direct",
+      "branch_mapping_status": "Historical candidate routing; not current rubric acceptance or an exclusion rule",
+      "catalogue_url": "https://github.com/pzg8794/DataScience/blob/94fa60bc767c8160375f798d88cd7687976dbb5c/CATALOGUE/entities/UOFR-EDF436/README.md",
+      "enrollment_completion_status": "Not established by this catalogue"
+    },
+    {
+      "id": "UOFR:EDE477",
+      "institution": "UofR",
+      "course_code": "EDE477",
+      "source_contexts": [
+        "Semester6/UofR",
+        "Semester6"
+      ],
+      "calendar_term": "not inferred from source-folder context",
+      "source_focus": "Social-studies historical inquiry, source evaluation, accessibility and climate-justice context.",
+      "evidence_limit": "Existing source explanations describe the task; delivery, individual contribution and effects need exact evidence.",
+      "meaning_basis": [
+        "EXISTING_SOURCE_SUPPORTED_MEANING"
+      ],
+      "legacy_candidate_primary_branch": "B4",
+      "legacy_candidate_secondary_branches": [
+        "B2",
+        "B3",
+        "B6"
+      ],
+      "legacy_candidate_portfolio_role": "direct",
+      "branch_mapping_status": "Historical candidate routing; not current rubric acceptance or an exclusion rule",
+      "catalogue_url": "https://github.com/pzg8794/DataScience/blob/94fa60bc767c8160375f798d88cd7687976dbb5c/CATALOGUE/entities/UOFR-EDE477/README.md",
+      "enrollment_completion_status": "Not established by this catalogue"
+    },
+    {
+      "id": "UOFR:EDE465CS",
+      "institution": "UofR",
+      "course_code": "EDE465CS",
+      "source_contexts": [
+        "Semester6/UofR"
+      ],
+      "calendar_term": "not inferred from source-folder context",
+      "source_focus": "Computer-science capstone/portfolio resource and tracker context.",
+      "evidence_limit": "Historical requirement and release-watch records do not establish a newly released assignment or current completion.",
+      "meaning_basis": [
+        "EXISTING_SOURCE_SUPPORTED_MEANING"
+      ],
+      "legacy_candidate_primary_branch": "S",
+      "legacy_candidate_secondary_branches": [
+        "B4",
+        "B3",
+        "B5",
+        "B6"
+      ],
+      "legacy_candidate_portfolio_role": "synthesis",
+      "branch_mapping_status": "Historical candidate routing; not current rubric acceptance or an exclusion rule",
+      "catalogue_url": "https://github.com/pzg8794/DataScience/blob/94fa60bc767c8160375f798d88cd7687976dbb5c/CATALOGUE/entities/UOFR-EDE465CS/README.md",
+      "enrollment_completion_status": "Not established by this catalogue"
+    },
+    {
+      "id": "UOFR:EDE465IN",
+      "institution": "UofR",
+      "course_code": "EDE465IN",
+      "source_contexts": [
+        "Semester6/UofR"
+      ],
+      "calendar_term": "not inferred from source-folder context",
+      "source_focus": "Inclusion capstone/portfolio resource and tracker context.",
+      "evidence_limit": "Broader inclusion evidence is not automatically an officially released course assignment.",
+      "meaning_basis": [
+        "EXISTING_SOURCE_SUPPORTED_MEANING"
+      ],
+      "legacy_candidate_primary_branch": "S",
+      "legacy_candidate_secondary_branches": [
+        "B1",
+        "B2",
+        "B3",
+        "B5",
+        "B6"
+      ],
+      "legacy_candidate_portfolio_role": "synthesis",
+      "branch_mapping_status": "Historical candidate routing; not current rubric acceptance or an exclusion rule",
+      "catalogue_url": "https://github.com/pzg8794/DataScience/blob/94fa60bc767c8160375f798d88cd7687976dbb5c/CATALOGUE/entities/UOFR-EDE465IN/README.md",
+      "enrollment_completion_status": "Not established by this catalogue"
+    },
+    {
+      "id": "UOFR:EDF435B",
+      "institution": "UofR",
+      "course_code": "EDF435B",
+      "source_contexts": [
+        "Semester6/UofR"
+      ],
+      "calendar_term": "not inferred from source-folder context",
+      "source_focus": "Historical seminar source mirror and resource route to EDF436.",
+      "evidence_limit": "Preserve mirror identity; do not count it as a separate required workload or additional accomplishment.",
+      "meaning_basis": [
+        "EXISTING_SOURCE_SUPPORTED_MEANING"
+      ],
+      "legacy_candidate_primary_branch": "B5",
+      "legacy_candidate_secondary_branches": [
+        "B6"
+      ],
+      "legacy_candidate_portfolio_role": "reference",
+      "branch_mapping_status": "Historical candidate routing; not current rubric acceptance or an exclusion rule",
+      "catalogue_url": "https://github.com/pzg8794/DataScience/blob/94fa60bc767c8160375f798d88cd7687976dbb5c/CATALOGUE/entities/UOFR-EDF435B/README.md",
+      "enrollment_completion_status": "Not established by this catalogue"
+    },
+    {
+      "id": "UOFR:EDF446",
+      "institution": "UofR",
+      "course_code": "EDF446",
+      "source_contexts": [
+        "Semester6/UofR"
+      ],
+      "calendar_term": "not inferred from source-folder context",
+      "source_focus": "Clinical resource library: planning templates, observation guidance and assignment examples.",
+      "evidence_limit": "Examples and reference requirements are not work completed by Piter.",
+      "meaning_basis": [
+        "EXISTING_SOURCE_SUPPORTED_MEANING"
+      ],
+      "legacy_candidate_primary_branch": "B5",
+      "legacy_candidate_secondary_branches": [
+        "B1",
+        "B3"
+      ],
+      "legacy_candidate_portfolio_role": "reference",
+      "branch_mapping_status": "Historical candidate routing; not current rubric acceptance or an exclusion rule",
+      "catalogue_url": "https://github.com/pzg8794/DataScience/blob/94fa60bc767c8160375f798d88cd7687976dbb5c/CATALOGUE/entities/UOFR-EDF446/README.md",
+      "enrollment_completion_status": "Not established by this catalogue"
+    },
+    {
+      "id": "UOFR:EDU427A",
+      "institution": "UofR",
+      "course_code": "EDU427A",
+      "source_contexts": [
+        "Semester6/UofR"
+      ],
+      "calendar_term": "not inferred from source-folder context",
+      "source_focus": "Literacy theory, standards and optional/audit source references.",
+      "evidence_limit": "Historical audit/optional context does not establish completion of full-credit assignments.",
+      "meaning_basis": [
+        "EXISTING_SOURCE_SUPPORTED_MEANING"
+      ],
+      "legacy_candidate_primary_branch": "B2",
+      "legacy_candidate_secondary_branches": [
+        "B1",
+        "B3"
+      ],
+      "legacy_candidate_portfolio_role": "reference",
+      "branch_mapping_status": "Historical candidate routing; not current rubric acceptance or an exclusion rule",
+      "catalogue_url": "https://github.com/pzg8794/DataScience/blob/94fa60bc767c8160375f798d88cd7687976dbb5c/CATALOGUE/entities/UOFR-EDU427A/README.md",
+      "enrollment_completion_status": "Not established by this catalogue"
+    },
+    {
+      "id": "UOFR:ED480",
+      "institution": "UofR",
+      "course_code": "ED480",
+      "source_contexts": [
+        "Semester6/UofR"
+      ],
+      "calendar_term": "not inferred from source-folder context",
+      "source_focus": "Archived second-language and bilingualism self-study references.",
+      "evidence_limit": "Retained historical/self-study source family; not a claim of completed required coursework.",
+      "meaning_basis": [
+        "EXISTING_SOURCE_SUPPORTED_MEANING"
+      ],
+      "legacy_candidate_primary_branch": "B2",
+      "legacy_candidate_secondary_branches": [
+        "B1"
+      ],
+      "legacy_candidate_portfolio_role": "reference",
+      "branch_mapping_status": "Historical candidate routing; not current rubric acceptance or an exclusion rule",
+      "catalogue_url": "https://github.com/pzg8794/DataScience/blob/94fa60bc767c8160375f798d88cd7687976dbb5c/CATALOGUE/entities/UOFR-ED480/README.md",
+      "enrollment_completion_status": "Not established by this catalogue"
+    },
+    {
+      "id": "UOFR:EDF417A",
+      "institution": "UofR",
+      "course_code": "EDF417A",
+      "source_contexts": [
+        "UNRESOLVED—no actual semester locator in ingested packet"
+      ],
+      "calendar_term": "not inferred from source-folder context",
+      "source_focus": "Retained historical course-code lead.",
+      "evidence_limit": "Semester source context and source-grounded artifact meaning remain unresolved.",
+      "meaning_basis": [
+        "METADATA_ASSOCIATION_ONLY"
+      ],
+      "legacy_candidate_primary_branch": "B5",
+      "legacy_candidate_secondary_branches": [
+        "B1",
+        "B6"
+      ],
+      "legacy_candidate_portfolio_role": "lead",
+      "branch_mapping_status": "Historical candidate routing; not current rubric acceptance or an exclusion rule",
+      "catalogue_url": "https://github.com/pzg8794/DataScience/blob/94fa60bc767c8160375f798d88cd7687976dbb5c/CATALOGUE/entities/UOFR-EDF417A/README.md",
+      "enrollment_completion_status": "Not established by this catalogue"
+    },
+    {
+      "id": "UOFR:EDF421A",
+      "institution": "UofR",
+      "course_code": "EDF421A",
+      "source_contexts": [
+        "UNRESOLVED—no actual semester locator in ingested packet"
+      ],
+      "calendar_term": "not inferred from source-folder context",
+      "source_focus": "Retained historical course-code lead.",
+      "evidence_limit": "Semester source context and source-grounded artifact meaning remain unresolved.",
+      "meaning_basis": [
+        "METADATA_ASSOCIATION_ONLY"
+      ],
+      "legacy_candidate_primary_branch": "B5",
+      "legacy_candidate_secondary_branches": [
+        "B1",
+        "B6"
+      ],
+      "legacy_candidate_portfolio_role": "lead",
+      "branch_mapping_status": "Historical candidate routing; not current rubric acceptance or an exclusion rule",
+      "catalogue_url": "https://github.com/pzg8794/DataScience/blob/94fa60bc767c8160375f798d88cd7687976dbb5c/CATALOGUE/entities/UOFR-EDF421A/README.md",
+      "enrollment_completion_status": "Not established by this catalogue"
+    },
+    {
+      "id": "UOFR:EDF490",
+      "institution": "UofR",
+      "course_code": "EDF490",
+      "source_contexts": [
+        "UNRESOLVED—no actual semester locator in ingested packet"
+      ],
+      "calendar_term": "not inferred from source-folder context",
+      "source_focus": "Retained practicum course-code lead.",
+      "evidence_limit": "Exact source context, practicum attribution and institutional completion remain unestablished by this catalogue.",
+      "meaning_basis": [
+        "METADATA_ASSOCIATION_ONLY"
+      ],
+      "legacy_candidate_primary_branch": "B5",
+      "legacy_candidate_secondary_branches": [
+        "B6"
+      ],
+      "legacy_candidate_portfolio_role": "lead",
+      "branch_mapping_status": "Historical candidate routing; not current rubric acceptance or an exclusion rule",
+      "catalogue_url": "https://github.com/pzg8794/DataScience/blob/94fa60bc767c8160375f798d88cd7687976dbb5c/CATALOGUE/entities/UOFR-EDF490/README.md",
+      "enrollment_completion_status": "Not established by this catalogue"
+    },
+    {
+      "id": "UOFR:EDF416E",
+      "institution": "UofR",
+      "course_code": "EDF416E",
+      "source_contexts": [
+        "UNRESOLVED—no actual semester locator in ingested packet"
+      ],
+      "calendar_term": "not inferred from source-folder context",
+      "source_focus": "Retained historical course-code lead.",
+      "evidence_limit": "Semester source context and source-grounded artifact meaning remain unresolved.",
+      "meaning_basis": [
+        "METADATA_ASSOCIATION_ONLY"
+      ],
+      "legacy_candidate_primary_branch": "B5",
+      "legacy_candidate_secondary_branches": [
+        "B6"
+      ],
+      "legacy_candidate_portfolio_role": "lead",
+      "branch_mapping_status": "Historical candidate routing; not current rubric acceptance or an exclusion rule",
+      "catalogue_url": "https://github.com/pzg8794/DataScience/blob/94fa60bc767c8160375f798d88cd7687976dbb5c/CATALOGUE/entities/UOFR-EDF416E/README.md",
+      "enrollment_completion_status": "Not established by this catalogue"
+    },
+    {
+      "id": "RIT:ISTE608",
+      "institution": "RIT",
+      "course_code": "ISTE608",
+      "source_contexts": [
+        "Semester1"
+      ],
+      "calendar_term": "not inferred from source-folder context",
+      "source_focus": "Relational data models, schema constraints and SQL queries.",
+      "evidence_limit": "Coursework representations and database execution are separate evidence states.",
+      "meaning_basis": [
+        "EXISTING_PREPARED_SOURCE_MEANING; no fresh primary-artifact retrieval"
+      ],
+      "legacy_candidate_primary_branch": "T1",
+      "legacy_candidate_secondary_branches": [],
+      "legacy_candidate_portfolio_role": "supporting",
+      "branch_mapping_status": "Historical candidate routing; not current rubric acceptance or an exclusion rule",
+      "catalogue_url": "https://github.com/pzg8794/DataScience/blob/94fa60bc767c8160375f798d88cd7687976dbb5c/CATALOGUE/entities/RIT-ISTE608/README.md",
+      "enrollment_completion_status": "Not established by this catalogue"
+    },
+    {
+      "id": "RIT:DSCI633",
+      "institution": "RIT",
+      "course_code": "DSCI633",
+      "source_contexts": [
+        "Semester1"
+      ],
+      "calendar_term": "not inferred from source-folder context",
+      "source_focus": "Data preparation, model evaluation and hospital-readmission analysis.",
+      "evidence_limit": "Saved code and measures do not establish clinical benefit or a newly validated result.",
+      "meaning_basis": [
+        "EXISTING_PREPARED_SOURCE_MEANING; no fresh primary-artifact retrieval"
+      ],
+      "legacy_candidate_primary_branch": "T1",
+      "legacy_candidate_secondary_branches": [],
+      "legacy_candidate_portfolio_role": "supporting",
+      "branch_mapping_status": "Historical candidate routing; not current rubric acceptance or an exclusion rule",
+      "catalogue_url": "https://github.com/pzg8794/DataScience/blob/94fa60bc767c8160375f798d88cd7687976dbb5c/CATALOGUE/entities/RIT-DSCI633/README.md",
+      "enrollment_completion_status": "Not established by this catalogue"
+    },
+    {
+      "id": "RIT:SWEN601",
+      "institution": "RIT",
+      "course_code": "SWEN601",
+      "source_contexts": [
+        "Semester1"
+      ],
+      "calendar_term": "not inferred from source-folder context",
+      "source_focus": "Knight-pathfinding representations, graph search and software test contracts.",
+      "evidence_limit": "A source description is not a fresh implementation inspection or test run.",
+      "meaning_basis": [
+        "EXISTING_PREPARED_SOURCE_MEANING; no fresh primary-artifact retrieval"
+      ],
+      "legacy_candidate_primary_branch": "T1",
+      "legacy_candidate_secondary_branches": [],
+      "legacy_candidate_portfolio_role": "supporting",
+      "branch_mapping_status": "Historical candidate routing; not current rubric acceptance or an exclusion rule",
+      "catalogue_url": "https://github.com/pzg8794/DataScience/blob/94fa60bc767c8160375f798d88cd7687976dbb5c/CATALOGUE/entities/RIT-SWEN601/README.md",
+      "enrollment_completion_status": "Not established by this catalogue"
+    },
+    {
+      "id": "RIT:BIO630",
+      "institution": "RIT",
+      "course_code": "BIO630",
+      "source_contexts": [
+        "Semester2"
+      ],
+      "calendar_term": "not inferred from source-folder context",
+      "source_focus": "Gene-prediction lab exports and report/notebook references.",
+      "evidence_limit": "Archive identity is qualified; source headers do not verify course-code equivalence.",
+      "meaning_basis": [
+        "EXISTING_PREPARED_SOURCE_MEANING; no fresh primary-artifact retrieval"
+      ],
+      "legacy_candidate_primary_branch": "T1",
+      "legacy_candidate_secondary_branches": [],
+      "legacy_candidate_portfolio_role": "supporting",
+      "branch_mapping_status": "Historical candidate routing; not current rubric acceptance or an exclusion rule",
+      "catalogue_url": "https://github.com/pzg8794/DataScience/blob/94fa60bc767c8160375f798d88cd7687976dbb5c/CATALOGUE/entities/RIT-BIO630/README.md",
+      "enrollment_completion_status": "Not established by this catalogue"
+    },
+    {
+      "id": "RIT:DSCI640",
+      "institution": "RIT",
+      "course_code": "DSCI640",
+      "source_contexts": [
+        "Semester2"
+      ],
+      "calendar_term": "not inferred from source-folder context",
+      "source_focus": "Attention/tensor operations and a separately attributed Nussinov activity.",
+      "evidence_limit": "Conflicting archive placement and source course identity remain unresolved.",
+      "meaning_basis": [
+        "EXISTING_PREPARED_SOURCE_MEANING; no fresh primary-artifact retrieval"
+      ],
+      "legacy_candidate_primary_branch": "T1",
+      "legacy_candidate_secondary_branches": [],
+      "legacy_candidate_portfolio_role": "supporting",
+      "branch_mapping_status": "Historical candidate routing; not current rubric acceptance or an exclusion rule",
+      "catalogue_url": "https://github.com/pzg8794/DataScience/blob/94fa60bc767c8160375f798d88cd7687976dbb5c/CATALOGUE/entities/RIT-DSCI640/README.md",
+      "enrollment_completion_status": "Not established by this catalogue"
+    },
+    {
+      "id": "RIT:DSCI644",
+      "institution": "RIT",
+      "course_code": "DSCI644",
+      "source_contexts": [
+        "Semester2"
+      ],
+      "calendar_term": "not inferred from source-folder context",
+      "source_focus": "Testing, mutation evidence, retrieval and code-recommendation work.",
+      "evidence_limit": "Requirements, implementation, examples and saved results remain distinct.",
+      "meaning_basis": [
+        "EXISTING_PREPARED_SOURCE_MEANING; no fresh primary-artifact retrieval"
+      ],
+      "legacy_candidate_primary_branch": "T1",
+      "legacy_candidate_secondary_branches": [],
+      "legacy_candidate_portfolio_role": "supporting",
+      "branch_mapping_status": "Historical candidate routing; not current rubric acceptance or an exclusion rule",
+      "catalogue_url": "https://github.com/pzg8794/DataScience/blob/94fa60bc767c8160375f798d88cd7687976dbb5c/CATALOGUE/entities/RIT-DSCI644/README.md",
+      "enrollment_completion_status": "Not established by this catalogue"
+    },
+    {
+      "id": "RIT:WHWS14",
+      "institution": "RIT",
+      "course_code": "WHWS14",
+      "source_contexts": [
+        "Semester2"
+      ],
+      "calendar_term": "not inferred from source-folder context",
+      "source_focus": "Retained source-directory reference.",
+      "evidence_limit": "Substantive source meaning is deferred; no completed work is inferred.",
+      "meaning_basis": [
+        "EXISTING_PREPARED_SOURCE_MEANING; no fresh primary-artifact retrieval"
+      ],
+      "legacy_candidate_primary_branch": "X",
+      "legacy_candidate_secondary_branches": [],
+      "legacy_candidate_portfolio_role": "out_of_scope",
+      "branch_mapping_status": "Historical candidate routing; not current rubric acceptance or an exclusion rule",
+      "catalogue_url": "https://github.com/pzg8794/DataScience/blob/94fa60bc767c8160375f798d88cd7687976dbb5c/CATALOGUE/entities/RIT-WHWS14/README.md",
+      "enrollment_completion_status": "Not established by this catalogue"
+    },
+    {
+      "id": "RIT:ISTE780",
+      "institution": "RIT",
+      "course_code": "ISTE780",
+      "source_contexts": [
+        "Semester3"
+      ],
+      "calendar_term": "not inferred from source-folder context",
+      "source_focus": "Statistical/ML coursework and equitable-bioinformatics project sources.",
+      "evidence_limit": "Technical comparisons and ethical arguments preserve their own result and provenance limits.",
+      "meaning_basis": [
+        "EXISTING_PREPARED_SOURCE_MEANING; no fresh primary-artifact retrieval"
+      ],
+      "legacy_candidate_primary_branch": "T1",
+      "legacy_candidate_secondary_branches": [
+        "T2"
+      ],
+      "legacy_candidate_portfolio_role": "supporting",
+      "branch_mapping_status": "Historical candidate routing; not current rubric acceptance or an exclusion rule",
+      "catalogue_url": "https://github.com/pzg8794/DataScience/blob/94fa60bc767c8160375f798d88cd7687976dbb5c/CATALOGUE/entities/RIT-ISTE780/README.md",
+      "enrollment_completion_status": "Not established by this catalogue"
+    },
+    {
+      "id": "RIT:IDAI700",
+      "institution": "RIT",
+      "course_code": "IDAI700",
+      "source_contexts": [
+        "Semester4"
+      ],
+      "calendar_term": "not inferred from source-folder context",
+      "source_focus": "AI ethics, participation, representation and enforceable accountability.",
+      "evidence_limit": "Original portfolio/paper and later research adaptations remain distinct versions.",
+      "meaning_basis": [
+        "EXISTING_PREPARED_SOURCE_MEANING; no fresh primary-artifact retrieval"
+      ],
+      "legacy_candidate_primary_branch": "T2",
+      "legacy_candidate_secondary_branches": [
+        "B6",
+        "B4"
+      ],
+      "legacy_candidate_portfolio_role": "supporting",
+      "branch_mapping_status": "Historical candidate routing; not current rubric acceptance or an exclusion rule",
+      "catalogue_url": "https://github.com/pzg8794/DataScience/blob/94fa60bc767c8160375f798d88cd7687976dbb5c/CATALOGUE/entities/RIT-IDAI700/README.md",
+      "enrollment_completion_status": "Not established by this catalogue"
+    },
+    {
+      "id": "RIT:DSCI601",
+      "institution": "RIT",
+      "course_code": "DSCI601",
+      "source_contexts": [
+        "Semester5"
+      ],
+      "calendar_term": "not inferred from source-folder context",
+      "source_focus": "Fairness-oriented sequential decisions, architecture and domain models.",
+      "evidence_limit": "Inherited research infrastructure, proposed gains and synthetic tests do not establish deployed or human outcomes.",
+      "meaning_basis": [
+        "EXISTING_PREPARED_SOURCE_MEANING; no fresh primary-artifact retrieval"
+      ],
+      "legacy_candidate_primary_branch": "T2",
+      "legacy_candidate_secondary_branches": [
+        "T1"
+      ],
+      "legacy_candidate_portfolio_role": "supporting",
+      "branch_mapping_status": "Historical candidate routing; not current rubric acceptance or an exclusion rule",
+      "catalogue_url": "https://github.com/pzg8794/DataScience/blob/94fa60bc767c8160375f798d88cd7687976dbb5c/CATALOGUE/entities/RIT-DSCI601/README.md",
+      "enrollment_completion_status": "Not established by this catalogue"
+    },
+    {
+      "id": "RIT:WSHN700",
+      "institution": "RIT",
+      "course_code": "WSHN700",
+      "source_contexts": [
+        "Semester4"
+      ],
+      "calendar_term": "not inferred from source-folder context",
+      "source_focus": "Research-methods requirements and unfilled journal-club/evaluation forms.",
+      "evidence_limit": "Instructor materials describe intended methods; they are not student-authored accomplishment or participation.",
+      "meaning_basis": [
+        "EXISTING_PREPARED_SOURCE_MEANING; no fresh primary-artifact retrieval"
+      ],
+      "legacy_candidate_primary_branch": "X",
+      "legacy_candidate_secondary_branches": [],
+      "legacy_candidate_portfolio_role": "out_of_scope",
+      "branch_mapping_status": "Historical candidate routing; not current rubric acceptance or an exclusion rule",
+      "catalogue_url": "https://github.com/pzg8794/DataScience/blob/94fa60bc767c8160375f798d88cd7687976dbb5c/CATALOGUE/entities/RIT-WSHN700/README.md",
+      "enrollment_completion_status": "Not established by this catalogue"
+    },
+    {
+      "id": "RIT:BIOL550",
+      "institution": "RIT",
+      "course_code": "BIOL550",
+      "source_contexts": [
+        "Semester5"
+      ],
+      "calendar_term": "not inferred from source-folder context",
+      "source_focus": "Collaborative reanalysis and bioinformatics laboratory sources.",
+      "evidence_limit": "Paragraph-level contribution boundaries preserve team authorship; Piter is not credited with the whole team study.",
+      "meaning_basis": [
+        "EXISTING_PREPARED_SOURCE_MEANING; no fresh primary-artifact retrieval"
+      ],
+      "legacy_candidate_primary_branch": "T1",
+      "legacy_candidate_secondary_branches": [
+        "T2"
+      ],
+      "legacy_candidate_portfolio_role": "supporting",
+      "branch_mapping_status": "Historical candidate routing; not current rubric acceptance or an exclusion rule",
+      "catalogue_url": "https://github.com/pzg8794/DataScience/blob/94fa60bc767c8160375f798d88cd7687976dbb5c/CATALOGUE/entities/RIT-BIOL550/README.md",
+      "enrollment_completion_status": "Not established by this catalogue"
+    },
+    {
+      "id": "RIT:NUTR215",
+      "institution": "RIT",
+      "course_code": "NUTR215",
+      "source_contexts": [
+        "Semester5"
+      ],
+      "calendar_term": "not inferred from source-folder context",
+      "source_focus": "Nutrition concepts, academic methods and onboarding references.",
+      "evidence_limit": "Syllabi and onboarding do not establish authored analysis or completed coursework.",
+      "meaning_basis": [
+        "EXISTING_PREPARED_SOURCE_MEANING; no fresh primary-artifact retrieval"
+      ],
+      "legacy_candidate_primary_branch": "X",
+      "legacy_candidate_secondary_branches": [],
+      "legacy_candidate_portfolio_role": "out_of_scope",
+      "branch_mapping_status": "Historical candidate routing; not current rubric acceptance or an exclusion rule",
+      "catalogue_url": "https://github.com/pzg8794/DataScience/blob/94fa60bc767c8160375f798d88cd7687976dbb5c/CATALOGUE/entities/RIT-NUTR215/README.md",
+      "enrollment_completion_status": "Not established by this catalogue"
+    },
+    {
+      "id": "RIT:CSCI739",
+      "institution": "RIT",
+      "course_code": "CSCI739",
+      "source_contexts": [
+        "Semester6"
+      ],
+      "calendar_term": "not inferred from source-folder context",
+      "source_focus": "Course-owned fidelity estimation, synthetic kernel methods and identified replay.",
+      "evidence_limit": "Reward, fidelity and routing/service outcomes are different targets.",
+      "meaning_basis": [
+        "EXISTING_PREPARED_SOURCE_MEANING; no fresh primary-artifact retrieval"
+      ],
+      "legacy_candidate_primary_branch": "T1",
+      "legacy_candidate_secondary_branches": [
+        "T2"
+      ],
+      "legacy_candidate_portfolio_role": "supporting",
+      "branch_mapping_status": "Historical candidate routing; not current rubric acceptance or an exclusion rule",
+      "catalogue_url": "https://github.com/pzg8794/DataScience/blob/94fa60bc767c8160375f798d88cd7687976dbb5c/CATALOGUE/entities/RIT-CSCI739/README.md",
+      "enrollment_completion_status": "Not established by this catalogue"
+    },
+    {
+      "id": "RIT:DSCI602",
+      "institution": "RIT",
+      "course_code": "DSCI602",
+      "source_contexts": [
+        "Semester6"
+      ],
+      "calendar_term": "not inferred from source-folder context",
+      "source_focus": "Capstone report, saved-record comparisons and service-evidence methods.",
+      "evidence_limit": "Configuration-specific reward or route balance is not a universal effect, service-equity result or human outcome.",
+      "meaning_basis": [
+        "EXISTING_PREPARED_SOURCE_MEANING; no fresh primary-artifact retrieval"
+      ],
+      "legacy_candidate_primary_branch": "T2",
+      "legacy_candidate_secondary_branches": [
+        "T1"
+      ],
+      "legacy_candidate_portfolio_role": "supporting",
+      "branch_mapping_status": "Historical candidate routing; not current rubric acceptance or an exclusion rule",
+      "catalogue_url": "https://github.com/pzg8794/DataScience/blob/94fa60bc767c8160375f798d88cd7687976dbb5c/CATALOGUE/entities/RIT-DSCI602/README.md",
+      "enrollment_completion_status": "Not established by this catalogue"
+    },
+    {
+      "id": "RIT:CSCI620",
+      "institution": "RIT",
+      "course_code": "CSCI620",
+      "source_contexts": [
+        "Semester unresolved — retain course lead"
+      ],
+      "calendar_term": "not inferred from source-folder context",
+      "source_focus": "Historical source references retained as a qualified course lead.",
+      "evidence_limit": "Course identity, current enrollment and originating-term equivalence remain unverified.",
+      "meaning_basis": [
+        "EXISTING_PREPARED_SOURCE_MEANING; no fresh primary-artifact retrieval"
+      ],
+      "legacy_candidate_primary_branch": "T1",
+      "legacy_candidate_secondary_branches": [
+        "T2"
+      ],
+      "legacy_candidate_portfolio_role": "lead",
+      "branch_mapping_status": "Historical candidate routing; not current rubric acceptance or an exclusion rule",
+      "catalogue_url": "https://github.com/pzg8794/DataScience/blob/94fa60bc767c8160375f798d88cd7687976dbb5c/CATALOGUE/entities/RIT-CSCI620/README.md",
+      "enrollment_completion_status": "Not established by this catalogue"
+    }
+  ]
+}
