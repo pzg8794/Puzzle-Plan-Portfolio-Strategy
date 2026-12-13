@@ -3,12 +3,12 @@
 ## Review documents
 
 - [UofR review folder](https://drive.google.com/drive/folders/1JqBpbaLL5v_yX3iYUJot0M3hEM23eb1s)
-- [Comprehensive CS/Inclusion Word overview](https://docs.google.com/document/d/1b3dcv3RCvLPQaiB9il2X3kfswhamWG6l/edit?usp=drivesdk&ouid=114328296736616323133&rtpof=true&sd=true)
-- [Digitally-Rich Teaching Word overview](https://docs.google.com/document/d/1PXG1yXBGb3-8QuAza5AEz22__1YQs_U6/edit?usp=drivesdk&ouid=114328296736616323133&rtpof=true&sd=true)
+- [Comprehensive CS/Inclusion Word author-review edition](https://docs.google.com/document/d/1b3dcv3RCvLPQaiB9il2X3kfswhamWG6l/edit?usp=drivesdk&ouid=114328296736616323133&rtpof=true&sd=true)
+- [Digitally-Rich Teaching Word author-review edition](https://docs.google.com/document/d/1PXG1yXBGb3-8QuAza5AEz22__1YQs_U6/edit?usp=drivesdk&ouid=114328296736616323133&rtpof=true&sd=true)
 - [Complete strategy](../strategy/portfolio-strategy.md)
 - [Master course catalogue](../registry/course-catalogue.md)
 
-The Word portfolio overviews show the established structure and selected original paragraphs for strategy, layout and content discussion. They are not complete portfolio submissions.
+The two Word documents are full editable author-review editions for strategy, layout and content discussion, not institutionally approved final submissions.
 
 ## Questions with context and rationale
 

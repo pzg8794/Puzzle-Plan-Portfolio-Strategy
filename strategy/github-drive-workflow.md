@@ -8,7 +8,7 @@
 | [DataScience master](https://github.com/pzg8794/DataScience/blob/94fa60bc767c8160375f798d88cd7687976dbb5c/README.md) | Semester, course, activity, placement and related source navigation. | Root catalogue authority. |
 | [Existing private evidence backend](https://github.com/pzg8794/Fall-2026-Semester-Master-Plan/blob/15ce3892c337cd58313352ce25864af90f271b4a/ADMIN/DATASCIENCE-SOURCE-REGISTRY-2026-12-05/runs/2026-12-05-soleh-ktv3w0or/MASTER-RECONCILIATION-2026-12-09/UOFR-REFERENCE-MEANING-INDEX.md) | Source meanings, attribution, versions, unresolved relationships and history. | Detailed evidence/provenance records. |
 | Original course, placement and project masters | Original work and its own versions, submission context and access rules. | Owning source authority. |
-| [UofR advisor-review folder](https://drive.google.com/drive/folders/1JqBpbaLL5v_yX3iYUJot0M3hEM23eb1s) | Editable Word strategy and portfolio overviews for discussion. | Review copies with explicit relationships to the versioned source. |
+| [UofR advisor-review folder](https://drive.google.com/drive/folders/1JqBpbaLL5v_yX3iYUJot0M3hEM23eb1s) | Editable Word strategy and full editable portfolio author-review editions for discussion. | Review copies with explicit relationships to the versioned source. |
 | Established LaTeX and Overleaf workflow | Approved portfolio source and preserved compiled editions. | Production workflow under the assigned operator. |
 
 The public repository changes how a reader finds the argument and evidence. Linked source permissions remain controlled by their existing owners and providers.
@@ -41,6 +41,6 @@ The complete artifact register remains in its existing private home. This new re
 
 ## Keep review copies connected
 
-The strategy Word document is a separate advisor-facing synthesis. The two portfolio Word overviews retain the structure and selected original paragraphs of their sources. Comments on any of these are review inputs. They do not silently overwrite approved TeX, declare institutional acceptance or create a new production edition.
+The strategy Word document is a separate advisor-facing synthesis. The two portfolio Word author-review editions contain the full editable author-review manuscripts and their selected evidence packages. Comments on any of these are review inputs. They do not silently overwrite approved TeX, declare institutional acceptance or create a new production edition.
 
 **Source basis:** [master authority](https://github.com/pzg8794/DataScience/blob/94fa60bc767c8160375f798d88cd7687976dbb5c/README.md), [portfolio plan](https://github.com/pzg8794/Fall-2026-Semester-Master-Plan/blob/15ce3892c337cd58313352ce25864af90f271b4a/ADMIN/DATASCIENCE-SOURCE-REGISTRY-2026-12-05/runs/2026-12-05-soleh-ktv3w0or/MASTER-PLAN-DRAFT.md), and [versioned exchange rules](https://github.com/pzg8794/Fall-2026-Semester-Master-Plan/blob/15ce3892c337cd58313352ce25864af90f271b4a/ADMIN/DATASCIENCE-SOURCE-REGISTRY-2026-12-05/runs/2026-12-05-soleh-ktv3w0or/WORKING-PORTFOLIO/PORTFOLIO-REVIEW-LINKS.md).

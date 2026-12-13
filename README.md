@@ -41,8 +41,8 @@ The broader [DataScience master](https://github.com/pzg8794/DataScience/blob/94f
 ## Review and source navigation
 
 - [UofR advisor-review folder](https://drive.google.com/drive/folders/1JqBpbaLL5v_yX3iYUJot0M3hEM23eb1s)
-- [CS/Inclusion Word overview](https://docs.google.com/document/d/1b3dcv3RCvLPQaiB9il2X3kfswhamWG6l/edit?usp=drivesdk&ouid=114328296736616323133&rtpof=true&sd=true)
-- [Digitally-Rich Teaching Word overview](https://docs.google.com/document/d/1PXG1yXBGb3-8QuAza5AEz22__1YQs_U6/edit?usp=drivesdk&ouid=114328296736616323133&rtpof=true&sd=true)
+- [CS/Inclusion Word author-review edition](https://docs.google.com/document/d/1b3dcv3RCvLPQaiB9il2X3kfswhamWG6l/edit?usp=drivesdk&ouid=114328296736616323133&rtpof=true&sd=true)
+- [Digitally-Rich Teaching Word author-review edition](https://docs.google.com/document/d/1PXG1yXBGb3-8QuAza5AEz22__1YQs_U6/edit?usp=drivesdk&ouid=114328296736616323133&rtpof=true&sd=true)
 - [Established versioned portfolio navigation](https://github.com/pzg8794/Fall-2026-Semester-Master-Plan/blob/15ce3892c337cd58313352ce25864af90f271b4a/ADMIN/DATASCIENCE-SOURCE-REGISTRY-2026-12-05/runs/2026-12-05-soleh-ktv3w0or/WORKING-PORTFOLIO/PORTFOLIO-REVIEW-LINKS.md)
 - [Source references and reading limits](sources.md)
 

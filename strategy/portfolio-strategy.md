@@ -73,19 +73,19 @@ A useful catalogue entry answers three questions: **What is this source? What do
 
 ## 5. How GitHub, Drive and the source registry work together
 
-The structure assigns a clear purpose to each location. The Word strategy and two portfolio overviews are organized in the [UofR advisor-review folder](https://drive.google.com/drive/folders/1JqBpbaLL5v_yX3iYUJot0M3hEM23eb1s). It supports convenient review while keeping version history and source authority visible. [S1, S4, S5]
+The structure assigns a clear purpose to each location. The Word strategy and two full editable portfolio author-review editions are organized in the [UofR advisor-review folder](https://drive.google.com/drive/folders/1JqBpbaLL5v_yX3iYUJot0M3hEM23eb1s). It supports convenient review while keeping version history and source authority visible. [S1, S4, S5]
 
 | Location | Purpose | Relationship to the other layers |
 |---|---|---|
 | Public strategy repository | Explains the framework, portfolio architecture, catalogue view and review process. | Points to existing masters and exact source versions; its public visibility does not change linked permissions. |
 | DataScience master catalogue | Navigates the academic and related source collection. | Retains course, semester, placement and activity relationships. |
 | Private evidence registry and original masters | Preserve detailed source identities, attribution, versions, evidence meanings and history. | Remain authoritative for the records they own. |
-| UofR Drive | Provides the Word strategy, advisor previews and accessible review copies or verified mirrors. | Supports discussion and feedback with a clear relationship to the relevant versioned source. |
+| UofR Drive | Provides the Word strategy, full editable portfolio author-review editions and accessible review copies or verified mirrors. | Supports discussion and feedback with a clear relationship to the relevant versioned source. |
 | Existing LaTeX and Overleaf production | Maintains the editable portfolio and compiled editions through the authorized workflow. | Integrates approved changes while preserving earlier editions. |
 
 For a selected piece, the record should retain its source identifier, owner, date or version, contribution, evidence type, supported meaning, proposed or documented portfolio relationship, access conditions and remaining limits. Exact source links belong beside the claim they support. The reading experience should explain the meaning in ordinary language, with technical identifiers available for verification rather than dominating the narrative.
 
-Advisor comments on a Word overview should return to the relevant strategy or manuscript source. A convenient review copy should not quietly become a competing edition. When a proposed change affects approved portfolio prose, the change must remain identifiable and follow the established author-review process. The production operator then integrates the agreed revision, checks the output and preserves the previous edition. [S5, S6]
+Advisor comments on a Word author-review edition should return to the relevant strategy or manuscript source. A convenient review copy should not quietly become a competing edition. When a proposed change affects approved portfolio prose, the change must remain identifiable and follow the established author-review process. The production operator then integrates the agreed revision, checks the output and preserves the previous edition. [S5, S6]
 
 ## 6. Selecting evidence without losing its limits
 
@@ -118,8 +118,8 @@ The advisor discussion can focus on four decisions: whether the Puzzle Plan give
 
 - [Public strategy and register](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Strategy)
 - [UofR advisor-review folder](https://drive.google.com/drive/folders/1JqBpbaLL5v_yX3iYUJot0M3hEM23eb1s)
-- [CS and Inclusion Word overview](https://docs.google.com/document/d/1b3dcv3RCvLPQaiB9il2X3kfswhamWG6l/edit?usp=drivesdk&ouid=114328296736616323133&rtpof=true&sd=true)
-- [Digitally-Rich Teaching Word overview](https://docs.google.com/document/d/1PXG1yXBGb3-8QuAza5AEz22__1YQs_U6/edit?usp=drivesdk&ouid=114328296736616323133&rtpof=true&sd=true)
+- [CS and Inclusion Word author-review edition](https://docs.google.com/document/d/1b3dcv3RCvLPQaiB9il2X3kfswhamWG6l/edit?usp=drivesdk&ouid=114328296736616323133&rtpof=true&sd=true)
+- [Digitally-Rich Teaching Word author-review edition](https://docs.google.com/document/d/1PXG1yXBGb3-8QuAza5AEz22__1YQs_U6/edit?usp=drivesdk&ouid=114328296736616323133&rtpof=true&sd=true)
 
 ## Source notes
 
