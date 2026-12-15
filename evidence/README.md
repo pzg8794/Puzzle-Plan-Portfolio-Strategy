@@ -2,6 +2,17 @@
 
 The portfolio argument selects evidence from the wider catalogue. A design, attributed contribution, assessed reflection and present interpretation can be valuable for different reasons. Each selected package keeps its existing label, contribution statement and version limits.
 
+## Read alongside the portfolios
+
+[Public portfolio evidence](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/main/README.md) follows the headings and evidence numbers in each manuscript. Select the portfolio first. A number belongs to the edition in which it appears.
+
+| Portfolio index | Follow a teaching decision | Appendix A |
+| --- | --- | --- |
+| [Computer Science and Inclusion](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/main/CS/README.md) | [P4 · Content Knowledge and Application](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/main/CS/P4.md) asks which mathematical relationships a model must preserve. | [Nine evidence packages](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/main/CS/Exhibits.md) |
+| [Digitally-Rich Teaching](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/main/OT3/README.md) | [§2.3 · Purposeful technology and accessible representation](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/main/OT3/2.3.md) follows a prediction from physical cards to code. | [Six evidence packages](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/main/OT3/Exhibits.md) |
+
+The table below keeps the original package labels. Use the companion for the current appendix order. A related reading can clarify a design choice when a classroom record is private. The original remains under its existing permissions.
+
 ## Six retained OT3 packages
 
 | Stable package label | Existing title | Role in the argument | Limit to retain |

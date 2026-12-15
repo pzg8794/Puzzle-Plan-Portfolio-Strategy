@@ -16,6 +16,7 @@ I am organizing my work around a question: **what becomes possible when we under
 | [Two-portfolio architecture](strategy/portfolio-architecture.md) | See the CS/Inclusion and OT3 structures and their complementary purposes. |
 | [UofR/RIT master catalogue view](registry/course-catalogue.md) | Browse all 50 retained course/source identities and their source boundaries. |
 | [Evidence selection and reuse](evidence/README.md) | Understand the six retained OT3 package identities and contribution limits. |
+| [Public portfolio evidence](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/main/README.md) | Follow the numbered evidence in [Computer Science and Inclusion](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/main/CS/README.md) or [Digitally-Rich Teaching](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/main/OT3/README.md) by section. |
 | [GitHub and Drive workflow](strategy/github-drive-workflow.md) | Find the authoritative source, review copy and production role. |
 | [Word strategy document](https://docs.google.com/document/d/1miLcP3wznRsc0R04vVuvfn9N2LeeI6cD/edit?usp=drivesdk&ouid=114328296736616323133&rtpof=true&sd=true) | Read and comment on the advisor-facing strategy in UofR Drive. |
 | [Advisor discussion guide](review/advisor-guide.md) | Review strategy, structure, content and submission readiness. |
@@ -29,6 +30,12 @@ I am organizing my work around a question: **what becomes possible when we under
 | **Digitally-Rich Teaching** — OT3 | Examine how tools and representations shape educational purpose, access, agency and professional judgment. | Shared framework → five synthesis sections → closing chapter → six evidence packages. |
 
 EQUITAS is one expression of the wider Puzzle Plan. RIT technical and research sources contribute through an explicit educational interpretation. Shared artifacts offer complementary perspectives while retaining their original identity and contribution.
+
+### One lesson, two questions
+
+In [P5 · Assessment of Learning](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/main/CS/P5.md), I ask how to tell whether a learner needs help opening Minecraft or planning a route. In [OT3 §2.4 · Assessment, active learning and professional responsibility](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/main/OT3/2.4.md), I compare the learner’s prediction with the first unexpected move. The same plan helps me decide what to ask next.
+
+The companion links to public materials where available. Classroom records and evaluations retain their existing access restrictions.
 
 ## The academic register
 
